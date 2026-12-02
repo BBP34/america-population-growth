@@ -1,0 +1,157 @@
+/* General Website */
+
+body {
+    background-color: white;
+    color: #222222;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Header */
+
+header {
+    background-color: #11263e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* Headline and Text */
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: #11263e;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    color: #11263e;
+}
+
+h3 {
+    font-size: 20px;
+    color: #11263e;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.category {
+    color: #346b91;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 21px;
+    color: #555555;
+}
+
+.byline {
+    font-size: 14px;
+    color: #666666;
+}
+
+/* Sections */
+
+section {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+/* Statistic Boxes */
+
+.stat {
+    background-color: #f0f4f8;
+    padding: 25px;
+    margin-bottom: 15px;
+    text-align: center;
+    border-top: 4px solid #346b91;
+}
+
+.stat h2 {
+    font-size: 36px;
+}
+
+.stat p {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* Visualization Spaces */
+
+.placeholder {
+    background-color: #f0f4f8;
+    border: 1px dashed #346b91;
+    padding: 80px 15px;
+    text-align: center;
+    color: #346b91;
+    margin-bottom: 20px;
+}
+
+/* Embedded Visualizations */
+
+iframe {
+    width: 100%;
+    border: none;
+}
+
+/* Footer */
+
+footer {
+    background-color: #11263e;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h3 {
+    color: white;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* Mobile Design */
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .subtitle {
+        font-size: 18px;
+    }
+
+    header h2 {
+        font-size: 20px;
+    }
+
+    nav a {
+        font-size: 14px;
+        margin: 5px;
+    }
+
+}
