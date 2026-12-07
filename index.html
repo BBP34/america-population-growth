@@ -1,206 +1,177 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>America's Population Growth</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>America by the Numbers</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <!-- My CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- Header -->
     <header>
-        <h1>America's Changing Population</h1>
-        <h2>Population Growth Across the United States, 2020–2025</h2>
-        <p>By Ben Belford-Peltzman</p>
+        <h2>AMERICA BY THE NUMBERS</h2>
+        <nav>
+            <a href="#overview">Overview</a>
+            <a href="#growth">Population Growth</a>
+            <a href="#trends">Regional Trends</a>
+            <a href="#sources">Sources</a>
+        </nav>
     </header>
 
-    <nav>
-        <a href="#overview">Overview</a>
-        <a href="#states">States</a>
-        <a href="#regions">Regions</a>
-        <a href="#analysis">Analysis</a>
-        <a href="#sources">Sources</a>
-    </nav>
+    <main class="container">
 
-    <main>
-
+        <!-- Headline -->
         <section id="overview">
+            <p class="category">POPULATION | 2020–2025</p>
 
-            <h2>America's Population at a Glance</h2>
+            <h1>Which States Are Growing the Fastest in America?</h1>
+
+            <p class="subtitle">Exploring five years of population growth and decline across the United States.</p>
+
+            <p class="byline">By Ben Belford-Peltzman | December 2026</p>
+        </section>
+
+        <hr>
+
+        <!-- Key Statistics -->
+        <div class="row">
+
+            <div class="col-md-4">
+                <div class="stat">
+                    <h2>341.8M</h2>
+                    <p>U.S. population in 2025</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="stat">
+                    <h2>9.76%</h2>
+                    <p>Population growth in Idaho</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="stat">
+                    <h2>2.47M</h2>
+                    <p>Additional residents in Texas</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Introduction -->
+        <section>
+            <h2>America's Changing Population</h2>
+
+            <p>Between 2020 and 2025, the population of the United States continued to grow. However, population growth has not been evenly distributed across the country. While some states have experienced significant growth, others have lost residents.</p>
+
+            <p>This project uses data from the U.S. Census Bureau to examine population changes across all 50 states.</p>
+        </section>
+
+        <!-- Population Map -->
+        <section>
+            <h2>Population Growth Across America</h2>
+
+            <p>Percentage change in population between July 2020 and July 2025.</p>
+
+            <div class="placeholder">
+                Datawrapper Map
+            </div>
+        </section>
+
+        <!-- State Rankings -->
+        <section id="growth">
+
+            <h2>Where Is America Growing?</h2>
+
+            <p>Population growth can be measured by both percentage change and the total number of residents gained.</p>
 
             <div class="row">
 
-                <div class="stat">
-                    <h2>TBD</h2>
-                    <p>U.S. Population in 2025</p>
-                </div>
+                <div class="col-md-6">
+                    <h3>Fastest-Growing States</h3>
 
-                <div class="stat">
-                    <h2>TBD</h2>
-                    <p>Fastest-Growing State</p>
-                </div>
-
-                <div class="stat">
-                    <h2>TBD</h2>
-                    <p>Largest Population Gain</p>
-                </div>
-
-            </div>
-
-            <h2>A Nation in Transition</h2>
-
-            <p>
-                Population growth can help explain how the United
-                States is changing. Where people choose to live
-                can affect housing, employment, transportation
-                and political representation.
-            </p>
-
-            <p>
-                This project examines population changes across
-                the United States between 2020 and 2025.
-            </p>
-
-            <div class="chart">
-                <h3>Population Growth by State</h3>
-                <p>Insert Datawrapper map here.</p>
-            </div>
-
-        </section>
-
-        <section id="states">
-
-            <h2>Which States Are Growing the Fastest?</h2>
-
-            <p>
-                Population growth can be measured through
-                percentage change or the total number of
-                residents gained. These measurements provide
-                different ways of understanding population growth.
-            </p>
-
-            <div class="row">
-
-                <div class="column">
-
-                    <div class="chart">
-                        <h3>Fastest-Growing States</h3>
-                        <p>Insert Datawrapper chart here.</p>
+                    <div class="placeholder">
+                        Datawrapper Bar Chart
                     </div>
-
                 </div>
 
-                <div class="column">
+                <div class="col-md-6">
+                    <h3>Largest Population Gains</h3>
 
-                    <div class="chart">
-                        <h3>Largest Population Gains</h3>
-                        <p>Insert Datawrapper chart here.</p>
+                    <div class="placeholder">
+                        Datawrapper Bar Chart
                     </div>
-
                 </div>
 
             </div>
+        </section>
 
-            <p>Insert findings from the state population data.</p>
+        <!-- Regional Trends -->
+        <section id="trends">
+
+            <h2>Understanding Regional Trends</h2>
+
+            <p>This section will explore population growth across the Northeast, Midwest, South and West.</p>
+
+            <div class="placeholder">
+                Regional Population Chart
+            </div>
 
         </section>
 
-        <section id="regions">
+        <!-- Knight Lab Timeline -->
+        <section>
 
-            <h2>Population Growth by Region</h2>
+            <h2>Five Years of Population Change</h2>
 
-            <p>
-                The United States Census Bureau divides the
-                country into four regions: the Northeast,
-                Midwest, South and West.
-            </p>
+            <p>Explore how the population of the United States changed between 2020 and 2025.</p>
 
-            <div class="chart">
-                <h3>Comparing America's Four Regions</h3>
-                <p>Insert Datawrapper chart here.</p>
+            <div class="placeholder">
+                Knight Lab Interactive Timeline
             </div>
-
-            <p>Insert findings about regional population growth.</p>
 
         </section>
 
-        <section id="analysis">
-
-            <h2>What Is Driving Population Growth?</h2>
-
-            <p>
-                Population changes can be influenced by
-                migration, births and deaths.
-            </p>
-
-            <div class="expert">
-
-                <h3>Expert Perspective</h3>
-
-                <p>Insert information from your live interview.</p>
-
-            </div>
-
-            <h2>Population Change Over Time</h2>
-
-            <div class="chart">
-                <h3>U.S. Population from 2020 to 2025</h3>
-                <p>Insert timeline or line chart here.</p>
-            </div>
-
-            <h2>What Does This Mean for the Future?</h2>
-
-            <p>Insert conclusion and final analysis here.</p>
-
-        </section>
-
+        <!-- Sources -->
         <section id="sources">
 
             <h2>Sources and Methodology</h2>
 
-            <p>
-                Population data was obtained from the
-                U.S. Census Bureau.
-            </p>
+            <p>This project uses the U.S. Census Bureau's Vintage 2025 Population Estimates. Population growth is calculated using estimates from July 2020 and July 2025.</p>
+
+            <p>State rankings exclude national totals, regional summaries, Washington, D.C., and Puerto Rico.</p>
 
             <p>
-                <a href="https://www.census.gov/programs-surveys/popest.html">
-                    U.S. Census Bureau Population Estimates
+                <a href="https://www.census.gov/data/datasets/time-series/demo/popest/2020s-state-total.html">
+                    U.S. Census Bureau Population Data
                 </a>
             </p>
-
-            <p>
-                Population change was calculated by subtracting
-                the 2020 population from the 2025 population.
-            </p>
-
-            <p>
-                Percentage change was calculated by dividing
-                the population change by the 2020 population
-                and multiplying by 100.
-            </p>
-
-            <p>Insert data diary link here.</p>
 
         </section>
 
     </main>
 
+    <!-- Footer -->
     <footer>
-
-        <p>Ben Belford-Peltzman | Syracuse University</p>
-
-        <p>JNL 221 Final Project</p>
-
-        <a href="https://github.com/BBP34/america-population-growth">
-            View Source Code
-        </a>
-
+        <h3>AMERICA BY THE NUMBERS</h3>
+        <p>Ben Belford-Peltzman</p>
+        <p>JNL 221 | Syracuse University | Fall 2026</p>
     </footer>
 
 </body>
 
 </html>
+
